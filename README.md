@@ -47,7 +47,6 @@ Here are some ideas to get you started:
 - 🧭 Vice Chairperson, IEEE Student Branch — led technical initiatives and coordinated 50+ student members
 - 💡 Passionate about building innovative technology solutions that solve real-world problems
 - 🎯 Currently open to: *[internships / roles you're targeting — e.g., Embedded Systems, IoT, Backend Development, Data Analytics]*
-- ⚡ Fun fact: *[add something memorable about yourself here]*
 
 <!-- Optional: add 2-3 personal interests as a bullet list here -->
 
@@ -122,14 +121,6 @@ Designed and developed an ESP32-based IoT embedded surveillance system using mul
 - 🇬🇧 English Language Certification (B2 Level) — Cambridge PET Exam, Cambridge University
 - 🛩️ Completed Boot Camp Training on Unmanned Aerial Systems (Drone Electronics), conducted by C-DAC Bangalore
 - 🏆 Participated in the National Level SIAM Project Competition, demonstrating innovative project development and technical problem-solving skills
-
----
-
-### 📚 Currently Learning
-
-- [Add a technology you're currently exploring]
-- [Add another]
-- [Add another]
 
 ---
 
